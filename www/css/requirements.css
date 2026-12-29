@@ -1,0 +1,352 @@
+﻿
+.requirements-page {
+  padding-bottom: 40px;
+}
+
+.req-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.85fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.req-main,
+.req-side {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.req-card {
+  background: #fff;
+  border: 1px solid #e5e9ef;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.req-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.req-card-heading strong {
+  display: block;
+  color: #263548;
+  font-size: 15px;
+}
+
+.req-card-heading small {
+  display: block;
+  color: #8290a0;
+  margin-top: 5px;
+  line-height: 1.5;
+}
+
+.req-step {
+  color: #73839a;
+  background: #f0f3f7;
+  padding: 6px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.req-card label {
+  display: block;
+  color: #536174;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.req-card input,
+.req-card select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 7px;
+  padding: 10px 11px;
+  border: 1px solid #dce2e9;
+  border-radius: 7px;
+  background: #fff;
+  color: #263548;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.req-card input:focus,
+.req-card select:focus {
+  border-color: #6688b6;
+  box-shadow: 0 0 0 2px rgba(102,136,182,.12);
+}
+
+.req-card input:disabled {
+  background: #f1f3f6;
+  color: #8993a0;
+}
+
+.req-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.req-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.req-primary,
+.req-secondary {
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.req-primary {
+  background: #34465d;
+  color: white;
+}
+
+.req-primary:hover {
+  background: #26384f;
+}
+
+.req-secondary {
+  background: #eef1f5;
+  color: #42536a;
+}
+
+.req-secondary:hover {
+  background: #e2e7ed;
+}
+
+.req-wide {
+  width: 100%;
+  margin-top: 14px;
+}
+
+.req-message {
+  color: #718174;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 13px 0 0;
+}
+
+.req-message.error {
+  color: #b64d4d;
+}
+
+.req-upload {
+  border: 1px dashed #cbd4df;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 25px 15px;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.req-upload.dragging {
+  border-color: #527cae;
+  background: #eef4fb;
+}
+
+.req-upload-symbol {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: #e9eef5;
+  color: #536e90;
+  font-size: 22px;
+}
+
+.req-upload strong {
+  color: #35465b;
+  font-size: 13px;
+}
+
+.req-upload small {
+  color: #8793a2;
+  font-size: 11px;
+}
+
+.req-upload button {
+  margin-top: 5px;
+}
+
+.req-result {
+  margin-top: 18px;
+  border: 1px solid #e4e9ef;
+  border-radius: 9px;
+  padding: 15px;
+}
+
+.req-result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.req-result-head strong {
+  font-size: 13px;
+  color: #35465b;
+}
+
+.req-result-head span {
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.req-check-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid #edf0f3;
+}
+
+.req-check-row strong {
+  display: block;
+  color: #3b4b60;
+  font-size: 12px;
+}
+
+.req-check-row small {
+  display: block;
+  color: #8290a0;
+  font-size: 10px;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.req-pass {
+  color: #347b59;
+}
+
+.req-fail {
+  color: #b64d4d;
+}
+
+.req-check-row span {
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.req-saved-list {
+  display: grid;
+  gap: 11px;
+}
+
+.req-empty {
+  color: #8a96a5;
+  background: #f7f9fb;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.req-saved-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  padding: 11px 0;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.req-saved-item strong {
+  display: block;
+  font-size: 12px;
+  color: #3b4b60;
+  overflow-wrap: anywhere;
+}
+
+.req-saved-item small {
+  display: block;
+  color: #8491a0;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.req-item-actions {
+  display: flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.req-item-actions button {
+  border: 0;
+  border-radius: 5px;
+  padding: 6px 9px;
+  background: #eef1f5;
+  color: #42536a;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.req-help {
+  background: #f7f9fc;
+}
+
+.req-help strong {
+  color: #35465b;
+  font-size: 13px;
+}
+
+.req-help p {
+  color: #758397;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .req-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .req-card {
+    padding: 15px;
+  }
+
+  .req-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .req-actions {
+    display: grid;
+  }
+
+  .req-primary,
+  .req-secondary {
+    width: 100%;
+  }
+
+  .req-result-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

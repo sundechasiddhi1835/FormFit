@@ -1,0 +1,26 @@
+
+.pdf-workspace{display:grid;grid-template-columns:225px minmax(0,1fr);gap:16px;min-height:620px}
+.pdf-pages,.pdf-editor{background:white;border:1px solid #e1e6ed;border-radius:8px;min-width:0}
+.pdf-pages-head,.pdf-editor-head{padding:16px;border-bottom:1px solid #e9edf2}
+.pdf-pages-head strong,.pdf-editor-head strong{font-size:13px}
+.pdf-pages-head small,.pdf-editor-head small{display:block;color:#8995a4;font-size:10px;margin-top:5px}
+.pdf-page-list{padding:12px;display:flex;flex-direction:column;gap:9px;max-height:560px;overflow:auto}
+.pdf-page-item{border:1px solid #e1e6ed;background:#fafbfd;border-radius:6px;padding:8px;cursor:pointer;text-align:left;color:#344154}
+.pdf-page-item.selected{border:2px solid #477fc7;background:#f0f5fc}
+.pdf-page-item canvas{display:block;width:100%;height:100px;object-fit:contain;background:#edf0f4;margin-bottom:7px}
+.pdf-page-item span{font-size:10px}
+.pdf-editor{display:flex;flex-direction:column}
+.pdf-toolbar{padding:12px 15px;display:flex;gap:7px;flex-wrap:wrap;border-bottom:1px solid #e9edf2}
+.pdf-tool{border:1px solid #dce2e9;background:white;color:#405168;padding:8px 10px;border-radius:5px;font-size:11px;cursor:pointer}
+.pdf-tool:hover{background:#f0f5fb}
+.pdf-tool.danger{color:#a84a4a}
+.pdf-preview{min-height:440px;flex:1;display:flex;align-items:center;justify-content:center;background:#eef1f5;padding:20px;overflow:auto}
+.pdf-preview canvas{max-width:100%;height:auto;box-shadow:0 3px 18px #24354a24;background:white}
+.pdf-preview-empty{text-align:center;color:#7f8b9b;font-size:12px;line-height:1.8}
+.pdf-bottom{padding:12px 16px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e9edf2;gap:8px;flex-wrap:wrap}
+.pdf-bottom span{font-size:11px;color:#7d8998}
+.pdf-open-button{background:#3977c7;color:white;border:0;border-radius:5px;padding:10px 13px;font-size:11px;font-weight:bold;cursor:pointer}
+.pdf-open-button:disabled{opacity:.5;cursor:not-allowed}
+.pdf-status{font-size:11px;color:#64806f;padding:10px 15px;min-height:34px}
+.pdf-empty-note{font-size:10px;color:#8c98a6;padding:12px}
+@media(max-width:750px){.pdf-workspace{grid-template-columns:1fr}.pdf-page-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-height:230px}.pdf-page-item canvas{height:90px}.pdf-preview{min-height:320px}}

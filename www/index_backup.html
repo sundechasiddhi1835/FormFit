@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#202a37">
+<title>FormFit — File Preparation Studio</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pdf-studio.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">F</span><span>FormFit<small>FILE PREPARATION STUDIO</small></span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav active" data-page="image"><span>▧</span> Image Studio</button>
+    <button class="nav" data-page="pdf"><span>▤</span> PDF Studio</button>
+    <button class="nav" data-page="requirements"><span>☷</span> Form Requirements</button>
+    <div class="nav-label second">TOOLS</div>
+    <button class="nav" data-page="batch"><span>▦</span> Batch Processing</button>
+    <div class="sidebar-bottom">
+      <div class="privacy"><span class="privacy-dot"></span> Private processing</div>
+      <small>Your files stay on this device.</small>
+      <div class="version">FORMFIT · LOCAL WORKSPACE</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb"><span>Workspace</span><b>/</b><strong id="crumb">Image Studio</strong></div>
+      <div class="top-actions"><span class="local-tag">● LOCAL MODE</span><button id="openTop" class="top-button">＋ Open file</button></div>
+    </header>
+
+    <section class="page" id="imagePage">
+      <div class="page-heading">
+        <div><div class="eyebrow">IMAGE WORKSPACE</div><h1>Image Studio</h1><p>Prepare photographs and signatures for online applications.</p></div>
+        <button class="subtle-button" id="resetAll">Reset workspace</button>
+      </div>
+
+      <div class="editor">
+        <section class="canvas-panel">
+          <div class="panel-head"><div><strong>Document preview</strong><small id="fileLabel">No file opened</small></div><span class="preview-status" id="previewStatus">EMPTY</span></div>
+          <div class="canvas-area" id="dropArea">
+            <div class="empty-state" id="emptyState">
+              <div class="upload-symbol">↑</div>
+              <h2>Open an image to begin</h2>
+              <p>Drag a photograph or signature here, or browse your device.</p>
+              <button class="primary-button" id="browseButton">Choose image</button>
+              <small>JPG · PNG · WEBP</small>
+            </div>
+            <canvas id="previewCanvas" hidden></canvas>
+          </div>
+          <div class="canvas-footer"><span id="dimensions">No image loaded</span><span id="fileSize"></span></div>
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden>
+        </section>
+
+        <aside class="inspector">
+          <div class="inspector-title"><strong>Editing controls</strong><small>Adjust your document</small></div>
+          <div class="control-section">
+            <div class="section-heading">IMAGE SIZE</div>
+            <div class="two-fields">
+              <label>Width (px)<input id="widthInput" type="number" min="1" max="12000" value="800"></label>
+              <label>Height (px)<input id="heightInput" type="number" min="1" max="12000" value="800"></label>
+            </div>
+            <label class="check"><input type="checkbox" id="aspect" checked> Maintain aspect ratio</label>
+          </div>
+          <div class="control-section">
+            <div class="section-heading">TRANSFORM</div>
+            <div class="button-row"><button id="rotateLeft" class="tool-button">↶ Rotate left</button><button id="rotateRight" class="tool-button">↷ Rotate right</button></div>
+          </div>
+          <div class="control-section">
+            <div class="section-heading">CROP AREA</div>
+            <div class="two-fields">
+              <label>Left (px)<input id="cropX" type="number" min="0" value="0"></label>
+              <label>Top (px)<input id="cropY" type="number" min="0" value="0"></label>
+              <label>Crop width<input id="cropW" type="number" min="1" value="0"></label>
+              <label>Crop height<input id="cropH" type="number" min="1" value="0"></label>
+            </div>
+            <small class="hint">Crop values refer to the original image.</small>
+          </div>
+          <div class="control-section">
+            <div class="section-heading">OUTPUT</div>
+            <label>Format<select id="format"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label>
+            <div class="range-head"><label for="quality">Quality</label><strong id="qualityValue">85%</strong></div>
+            <input type="range" id="quality" min="10" max="100" value="85">
+            <label>Maximum file size (KB)<input id="maxSize" type="number" min="1" placeholder="Optional"></label>
+          </div>
+          <div class="inspector-actions"><button id="processButton" class="primary-button full" disabled>Process image</button><button id="downloadButton" class="download-button full" disabled>↓ Export image</button></div>
+          <p class="message" id="message" role="status">Open an image to start editing.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page other-page" id="otherPage" hidden>
+      <div class="page-heading"><div><div class="eyebrow" id="otherEyebrow">WORKSPACE</div><h1 id="otherTitle">PDF Studio</h1><p id="otherDescription"></p></div></div>
+      <div class="coming-workspace">
+        <div class="workspace-symbol" id="otherSymbol">▤</div>
+        <h2 id="otherHeading">PDF workspace</h2>
+        <p id="otherText"></p>
+        <span class="build-label">WORKSPACE UNDER DEVELOPMENT</span>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pdf-studio.js"></script>
+</body>
+</html>
